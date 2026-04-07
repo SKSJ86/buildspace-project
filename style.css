@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 230px;
+    background: linear-gradient(180deg, #4f46e5, #7c3aed);
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar p {
+    margin: 12px 0;
+    opacity: 0.9;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 25px;
+}
+
+/* TOPBAR */
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.top input {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    width: 220px;
+    background: #eef2ff;
+}
+
+/* PROFILE */
+.profile {
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* TAGS */
+.tag {
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 6px 12px;
+    margin: 5px 5px 0 0;
+    border-radius: 20px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+/* HEADINGS */
+h2 {
+    margin-top: 30px;
+    color: #333;
+}
+
+/* DARK MODE */
+.dark {
+    background: #0f172a;
+    color: white;
+}
+
+.dark .card {
+    background: #1e293b;
+}
+
+.dark .sidebar {
+    background: black;
+}
